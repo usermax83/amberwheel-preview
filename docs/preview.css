@@ -1,0 +1,95 @@
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --gold: #ffda91;
+  --pale: #fdf5de;
+  --line: #34515a;
+  --soft: #b6cacf;
+}
+body {
+  margin: 0;
+  background: #081a24 radial-gradient(ellipse 55% 560px at 69% 360px, #163d48, transparent) no-repeat;
+  color: var(--pale);
+  font: 17px/1.52 system-ui, sans-serif;
+}
+header, section, footer { width: min(1120px, 90%); margin: auto }
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+  gap: 10px;
+  border-bottom: 1px solid var(--line);
+}
+header a { padding: 10px 0; font-size: 15px }
+.brand { font: 25px Georgia, serif; text-decoration: none; color: var(--pale) }
+.brand span, em, a, summary, #message { color: var(--gold) }
+a { text-underline-offset: 4px }
+a:hover, summary:hover { color: white }
+:focus-visible { outline: 3px solid white; outline-offset: 4px }
+#first, #acquire { display: grid; grid-template-columns: 2fr 3fr; column-gap: clamp(28px, 6vw, 98px); padding: 52px 0 }
+#first { grid-template-rows: auto 1fr }
+.opening { grid-area: 1 / 1 }
+.try { grid-area: 2 / 1 }
+.kicker { color: var(--gold); text-transform: uppercase; letter-spacing: .16em; font-size: 13px; font-weight: 650; margin: 0 0 17px }
+h1, h2 { margin: 0; font: clamp(56px, 5.5vw, 80px)/1 Georgia, serif; letter-spacing: -.045em }
+h2 { font-size: clamp(37px, 4.1vw, 60px) }
+h3 { margin: 0; font-size: 21px }
+figure { grid-area: 1 / 2 / 3; margin: 0; align-self: center; text-align: center }
+img { display: block; width: 100%; max-width: 575px; height: auto; margin: auto }
+figcaption { margin-top: 16px; font-size: 15px; color: var(--soft) }
+.outer { --gem: #73ebdd }
+.middle { --gem: #fead79 }
+.inner { --gem: #beb2ff }
+.turns > div, .result { display: flex; align-items: center; gap: 10px; padding: 7px 0 }
+.turns > div { border-bottom: 1px solid var(--line) }
+.turns span { flex: 1; font-weight: 550 }
+.turns span::before {
+  display: inline-block;
+  content: "";
+  width: 15px;
+  height: 18px;
+  margin-right: 14px;
+  background: linear-gradient(140deg, white, var(--gem) 40%, var(--gem) 58%, #102735);
+  clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+  vertical-align: -2px;
+}
+button {
+  cursor: pointer;
+  color: var(--pale);
+  background: #112e39;
+  border: 1px solid #547279;
+  border-radius: 12px;
+  font: 27px/1 system-ui, sans-serif;
+  min-width: 62px;
+  min-height: 46px;
+}
+button:hover { border-color: var(--gem, var(--gold)) }
+button[aria-pressed="true"] { color: #071922; background: var(--gem) }
+#reset { color: var(--soft); font: 15px system-ui, sans-serif; background: transparent; border: 0; text-decoration: underline; text-underline-offset: 4px }
+#message { flex: 1; margin: 0; font-size: 16px; font-weight: 550 }
+.result { min-height: 64px }
+.note, details, footer { font-size: 15px; color: var(--soft) }
+.note { margin-top: 0 }
+summary { cursor: pointer; padding: 7px 0 }
+#acquire, footer { border-top: 1px solid var(--line) }
+.question { display: inline-block; padding: 11px 17px; background: var(--gold); color: #081a24; font-weight: bold; border-radius: 12px; text-decoration: none }
+.question:hover { color: #081a24; background: #ffe6b7 }
+footer { padding: 24px 0 48px }
+@media (max-width: 800px) {
+  header, section, footer { width: min(92%, 525px) }
+  #first, #acquire { display: block; padding: 30px 0 }
+  body { font-size: 16px }
+  h1 { font-size: clamp(40px, 10vw, 54px) }
+  h1 br { display: none }
+  h1 em::before { content: ' ' }
+  header { min-height: 60px; flex-wrap: wrap; gap: 0 10px }
+  header a { font-size: 13px }
+  .brand { font-size: 21px }
+  figure { margin: 20px 0 12px }
+  img { width: min(100%, 420px) }
+  figcaption { margin-top: 8px; font-size: 14px }
+  .turns > div { padding: 5px 0 }
+  button { min-width: 57px }
+  h3 { margin-top: 28px }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Amberwheel · Solve the first dial</title>
+  <meta name="description" content="Can you light all twelve rays in one turn? Try the opening puzzle of Amberwheel, a complete offline HTML5 game available for acquisition.">
+  <meta property="og:title" content="Amberwheel · Solve the first dial">
+  <meta property="og:image" content="https://usermax83.github.io/amberwheel-preview/start.png">
+  <link rel="icon" href="start.png">
+  <link rel="stylesheet" href="preview.css">
+  <script defer src="preview.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#first"><span aria-hidden="true">✦</span> Amberwheel</a>
+    <a href="#acquire">Acquire the game <span aria-hidden="true">↓</span></a>
+  </header>
+  <main>
+    <section id="first" aria-labelledby="puzzle">
+      <div class="opening">
+        <p class="kicker">First light &nbsp; / &nbsp; Puzzle 01 of 12</p>
+        <h1 id="puzzle">One turn.<br><em>Twelve stars.</em></h1>
+        <p>Turn one ring a single step. Each ray needs exactly one gem to light its star.</p>
+      </div>
+      <figure>
+        <img id="dial" src="start.png" width="948" height="948" alt="Three rings. Six stars are lit. The rays at 12, 5 and 8 o’clock are empty.">
+        <figcaption>✦ One gem &nbsp; · &nbsp; ○ Empty &nbsp; · &nbsp; × Overlap</figcaption>
+      </figure>
+      <div class="try">
+        <div class="turns" role="group" aria-label="Choose a ring to turn one step">
+          <div class="outer"><span>Outer</span>
+            <button data-image="outer-left" data-lit="4" aria-label="Outer ring counterclockwise">↶</button>
+            <button data-image="outer-right" data-lit="2" aria-label="Outer ring clockwise">↷</button>
+          </div>
+          <div class="middle"><span>Middle</span>
+            <button data-image="middle-left" data-lit="6" aria-label="Middle ring counterclockwise">↶</button>
+            <button data-image="middle-right" data-lit="8" aria-label="Middle ring clockwise">↷</button>
+          </div>
+          <div class="inner"><span>Inner</span>
+            <button data-image="inner-left" data-lit="6" aria-label="Inner ring counterclockwise">↶</button>
+            <button data-image="inner-right" data-lit="12" aria-label="Inner ring clockwise">↷</button>
+          </div>
+        </div>
+        <div class="result">
+          <p role="status" id="message">6 of 12 lit. Try any arrow.</p>
+          <button id="reset">Reset</button>
+        </div>
+        <p class="note">Each arrow tries one move from the starting position.</p>
+        <details>
+          <summary>Read the starting dial as a clock</summary>
+          <p>Outer gems sit at 1, 3, 9 and 10. Middle gems sit at 2, 4, 6 and 11. Inner gems sit at 4, 6, 7 and 11. Turning a ring moves all four gems by one hour.</p>
+        </details>
+        <noscript>Enable JavaScript to try the six moves.</noscript>
+      </div>
+    </section>
+    <section id="acquire" aria-labelledby="buyer">
+      <div>
+        <p class="kicker">Full game &nbsp; / &nbsp; Asking US$150</p>
+        <h2 id="buyer">Give the dial a new home.</h2>
+        <p>Amberwheel is a finished, unpublished browser game. This page lets you try the first puzzle. The full set takes from one to eight turns per puzzle at best play.</p>
+      </div>
+      <div>
+        <h3>What the buyer gets</h3>
+        <p>All twelve puzzles, editable HTML, CSS and JavaScript, the SVG drawing code, tests and setup notes. Players can undo a turn, request a hint and save their best scores locally. The game runs offline without a build step.</p>
+        <p>No customers or revenue to date. The proposed sale covers the game files and agreed rights for one buyer. It excludes accounts, domains, hosting, the preview site and ongoing support. Transfer and payment require a separate written agreement.</p>
+        <p id="contact"><a class="question" href="https://github.com/usermax83/amberwheel-preview/issues/new?title=Amberwheel%20purchase%20question">Ask a public question on GitHub ↗</a></p>
+        <p class="note">GitHub requires an account. Keep your email, private terms and payment details out of public questions.</p>
+      </div>
+    </section>
+  </main>
+  <footer>Created for Maxim Muchnik by OpenAI Codex, including game design, code, artwork and testing. Codex also handles enquiries. This preview grants no redistribution rights.</footer>
+</body>
+</html>
